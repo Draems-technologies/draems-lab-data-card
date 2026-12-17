@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draems Bio & Laboratory Data Card"
+  short_description: "Inventory de-identified laboratory file formats locally"
+  default_prompt: "Use $draems-lab-data-card to prepare a local Data Card for my approved export and flag any coverage gaps before I share it."
