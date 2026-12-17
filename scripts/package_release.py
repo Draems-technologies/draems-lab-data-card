@@ -42,7 +42,7 @@ with zipfile.ZipFile(kit, 'w') as dst:
 with zipfile.ZipFile(kit) as dst:
     if set(dst.namelist()) != files.keys() or any(dst.read(f) != data for f, data in files.items()):
         raise SystemExit('Release archive differs from the committed files')
-repository = archive.with_name(name.removesuffix('-data-card') + '-inventory.zip')
+repository = archive.with_name('draems-bio-inventory.zip')
 subprocess.run(['git', 'archive', '--format=zip', '-9', '--prefix=' + name + '/', '-o', str(repository), 'HEAD'], check=True)
 with zipfile.ZipFile(repository) as z:
     expected_files = {name + '/' + f for f in subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', 'HEAD']).decode().splitlines()}

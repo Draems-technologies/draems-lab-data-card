@@ -6,7 +6,7 @@ Describe file counts and storage formats for an approved de-identified export. U
 
 Complete your questionnaire and use the scan prompt for this collection. The [guided scanner](inventory/README.md) runs locally and produces one return ZIP with a PDF, a file-level Excel inventory, technical answers and the measurement files. Keep the ZIP intact and import it into the same questionnaire. Check all declared systems and correct any differences before making the final report.
 
-[Download the full scanner repository](https://github.com/Draems-technologies/draems-lab-data-card/releases/latest/download/draems-lab-inventory.zip) · [Verify the release](https://github.com/Draems-technologies/draems-lab-data-card/releases/latest/download/SHA256SUMS)
+[Download the full scanner repository](https://github.com/Draems-technologies/draems-lab-data-card/releases/latest/download/draems-bio-inventory.zip) · [Verify the release](https://github.com/Draems-technologies/draems-lab-data-card/releases/latest/download/SHA256SUMS)
 
 ## Standalone tools
 
